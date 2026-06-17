@@ -6,7 +6,7 @@ This is a template repository for C# katas. It contains a basic project structur
 
 This boilerplate include:
 
-- ➕ [.NET 7.0](https://docs.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-7) as language version
+- ➕ [.NET 9.0](https://docs.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-7) as language version
 - 🧪 [xUnit](https://xunit.net/) as testing framework
 - ✅ [FluentAssertions](https://fluentassertions.com/) as assertion library
 - 🐋 [Docker](https://www.docker.com/) as containerization platform
